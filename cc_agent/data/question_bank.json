@@ -1,0 +1,217 @@
+[
+  {
+    "id": "Q1",
+    "block": "eligibility",
+    "question": "To start, what is your approximate monthly take-home income?",
+    "profile_key": "income_bracket",
+    "options": [
+      { "label": "Below ₹25,000", "tag": "entry" },
+      { "label": "₹25,000 – ₹50,000", "tag": "mid_low" },
+      { "label": "₹50,000 – ₹1,00,000", "tag": "mid" },
+      { "label": "₹1,00,000 – ₹2,00,000", "tag": "high" },
+      { "label": "Above ₹2,00,000", "tag": "premium" }
+    ],
+    "multi_select": false
+  },
+  {
+    "id": "Q2",
+    "block": "eligibility",
+    "question": "What is your employment type?",
+    "profile_key": "employment_type",
+    "options": [
+      { "label": "Salaried (Private Sector)", "tag": "salaried_pvt" },
+      { "label": "Salaried (Government / PSU)", "tag": "salaried_govt" },
+      { "label": "Self-employed / Business Owner", "tag": "self_employed" },
+      { "label": "Freelancer / Consultant", "tag": "freelancer" },
+      { "label": "Student", "tag": "student" }
+    ],
+    "multi_select": false
+  },
+  {
+    "id": "Q3",
+    "block": "eligibility",
+    "question": "Do you know your current CIBIL / credit score range?",
+    "profile_key": "cibil_bracket",
+    "options": [
+      { "label": "Excellent (750+)", "tag": "excellent" },
+      { "label": "Good (700–749)", "tag": "good" },
+      { "label": "Fair (650–699)", "tag": "fair" },
+      { "label": "Poor (Below 650)", "tag": "poor" },
+      { "label": "I don't know / No credit history", "tag": "unknown" }
+    ],
+    "multi_select": false
+  },
+  {
+    "id": "Q4",
+    "block": "spending_habits",
+    "question": "Roughly how much do you spend via credit/debit cards each month in total?",
+    "profile_key": "monthly_spend",
+    "options": [
+      { "label": "Below ₹10,000", "tag": "very_low" },
+      { "label": "₹10,000 – ₹25,000", "tag": "low" },
+      { "label": "₹25,000 – ₹50,000", "tag": "medium" },
+      { "label": "₹50,000 – ₹1,00,000", "tag": "high" },
+      { "label": "Above ₹1,00,000", "tag": "very_high" }
+    ],
+    "multi_select": false
+  },
+  {
+    "id": "Q5",
+    "block": "spending_habits",
+    "question": "Which categories do you spend the MOST on every month? (Pick up to 3)",
+    "profile_key": "top_categories",
+    "options": [
+      { "label": "🛒 Groceries / Supermarkets", "tag": "groceries" },
+      { "label": "🍽️ Dining & Restaurants / Food Delivery", "tag": "dining" },
+      { "label": "📦 Online Shopping (Amazon, Flipkart)", "tag": "online_shopping" },
+      { "label": "✈️ Travel (Flights, Hotels, Cabs)", "tag": "travel" },
+      { "label": "⛽ Fuel / Petrol", "tag": "fuel" },
+      { "label": "🏥 Healthcare / Medical Expenses", "tag": "healthcare" },
+      { "label": "🎬 Entertainment / OTT / Movies", "tag": "entertainment" },
+      { "label": "🧾 Utility Bills (Electricity, Water, WiFi)", "tag": "utility_bills" },
+      { "label": "⚡ UPI Payments & Merchant QR", "tag": "upi_payments" },
+      { "label": "📚 Education / Online Courses", "tag": "education" },
+      { "label": "🛍️ Fashion & Lifestyle Retail", "tag": "fashion" }
+    ],
+    "multi_select": true,
+    "max_select": 3
+  },
+  {
+    "id": "Q6",
+    "block": "spending_habits",
+    "question": "What proportion of your spending is online vs offline in physical stores?",
+    "profile_key": "spend_mode",
+    "options": [
+      { "label": "Mostly Online (70%+ online)", "tag": "online_heavy" },
+      { "label": "Mix of Both (roughly 50/50)", "tag": "mixed" },
+      { "label": "Mostly Offline (70%+ at stores)", "tag": "offline_heavy" }
+    ],
+    "multi_select": false
+  },
+  {
+    "id": "Q7",
+    "block": "travel_lifestyle",
+    "question": "How often do you travel by air in a year (domestic + international)?",
+    "profile_key": "travel_frequency",
+    "options": [
+      { "label": "Rarely (0–2 times a year)", "tag": "rare" },
+      { "label": "Occasionally (3–6 times a year)", "tag": "occasional" },
+      { "label": "Frequently (7–12 times a year)", "tag": "frequent" },
+      { "label": "Very Frequently (12+ times a year)", "tag": "very_frequent" }
+    ],
+    "multi_select": false
+  },
+  {
+    "id": "Q8",
+    "block": "travel_lifestyle",
+    "question": "Do you travel mostly domestically, internationally, or both?",
+    "profile_key": "travel_type",
+    "options": [
+      { "label": "Mostly Domestic", "tag": "domestic" },
+      { "label": "Mostly International", "tag": "international" },
+      { "label": "Both equally", "tag": "both" },
+      { "label": "I don't travel by air", "tag": "none" }
+    ],
+    "multi_select": false
+  },
+  {
+    "id": "Q9",
+    "block": "travel_lifestyle",
+    "question": "How important is complimentary airport lounge access to you?",
+    "profile_key": "lounge_priority",
+    "options": [
+      { "label": "Must-have / Very Important", "tag": "high_priority" },
+      { "label": "Nice to have, but not mandatory", "tag": "medium_priority" },
+      { "label": "Not important to me", "tag": "low_priority" }
+    ],
+    "multi_select": false
+  },
+  {
+    "id": "Q10",
+    "block": "fuel_commute",
+    "question": "How much do you spend on fuel per month approximately?",
+    "profile_key": "fuel_spend_monthly",
+    "options": [
+      { "label": "I don't spend on fuel / EV", "tag": "none" },
+      { "label": "Below ₹2,000", "tag": "low" },
+      { "label": "₹2,000 – ₹5,000", "tag": "medium" },
+      { "label": "₹5,000 – ₹10,000", "tag": "high" },
+      { "label": "Above ₹10,000", "tag": "very_high" }
+    ],
+    "multi_select": false
+  },
+  {
+    "id": "Q11",
+    "block": "fuel_commute",
+    "question": "Which fuel brand do you primarily refuel at?",
+    "profile_key": "fuel_brand",
+    "options": [
+      { "label": "BPCL (Bharat Petroleum)", "tag": "bpcl" },
+      { "label": "IOCL (Indian Oil)", "tag": "iocl" },
+      { "label": "HPCL (Hindustan Petroleum)", "tag": "hpcl" },
+      { "label": "Any bunk / No brand loyalty", "tag": "any" },
+      { "label": "Not applicable / Don't buy fuel", "tag": "none" }
+    ],
+    "multi_select": false
+  },
+  {
+    "id": "Q12",
+    "block": "financial_preferences",
+    "question": "What is your annual fee tolerance for a credit card?",
+    "profile_key": "fee_tolerance",
+    "options": [
+      { "label": "Lifetime Free (LTF) only — ₹0 fee", "tag": "zero" },
+      { "label": "Up to ₹1,000 per year", "tag": "low" },
+      { "label": "₹1,000 – ₹3,000 per year", "tag": "medium" },
+      { "label": "₹3,000 – ₹10,000 per year (for premium perks)", "tag": "high" },
+      { "label": "No limit — highest rewards/luxury cards", "tag": "unlimited" }
+    ],
+    "multi_select": false
+  },
+  {
+    "id": "Q13",
+    "block": "financial_preferences",
+    "question": "What type of rewards do you prefer receiving?",
+    "profile_key": "reward_preference",
+    "options": [
+      { "label": "💵 Direct Cashback (statement credit)", "tag": "cashback" },
+      { "label": "🎁 Reward Points (vouchers, shopping catalog)", "tag": "points" },
+      { "label": "✈️ Airline Miles & Hotel Loyalty Points", "tag": "miles" },
+      { "label": "🤷 Maximize whatever gives the best net value", "tag": "any" }
+    ],
+    "multi_select": false
+  },
+  {
+    "id": "Q14",
+    "block": "existing_cards",
+    "question": "Do you already hold credit cards? If yes, with which bank(s)?",
+    "profile_key": "existing_cards",
+    "options": [
+      { "label": "No, this will be my first credit card", "tag": "none" },
+      { "label": "HDFC Bank", "tag": "hdfc" },
+      { "label": "SBI Card", "tag": "sbi" },
+      { "label": "ICICI Bank", "tag": "icici" },
+      { "label": "Axis Bank", "tag": "axis" },
+      { "label": "Other / Multiple Banks", "tag": "other" }
+    ],
+    "multi_select": true
+  },
+  {
+    "id": "Q15",
+    "block": "goals",
+    "question": "Finally, what is your #1 PRIMARY goal with this new credit card?",
+    "profile_key": "primary_goal",
+    "options": [
+      { "label": "💸 Maximum cash savings on daily expenses", "tag": "savings" },
+      { "label": "🛒 Best rewards on online shopping (Amazon/Flipkart)", "tag": "ecommerce" },
+      { "label": "✈️ Free flights, hotel stays, and airport lounge perks", "tag": "travel" },
+      { "label": "⛽ Surcharge waiver and savings on fuel/petrol", "tag": "fuel" },
+      { "label": "🏗️ Building / improving my CIBIL credit score", "tag": "credit_building" },
+      { "label": "💳 A simple, zero-maintenance free starter card", "tag": "simplicity" },
+      { "label": "👑 Premium concierge, golf, and dining privileges", "tag": "lifestyle" },
+      { "label": "⚡ Scan & Pay via UPI using credit card (RuPay)", "tag": "upi" },
+      { "label": "🔒 Secured credit card backed by Fixed Deposit (no income proof)", "tag": "secured" }
+    ],
+    "multi_select": false
+  }
+]
