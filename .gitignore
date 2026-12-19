@@ -32,7 +32,7 @@ build/
 scratch/
 *.tmp
 
-.opencode
-.agents
+.opencode/
+.agents/
 .env
 pytes-of-hemu1/
